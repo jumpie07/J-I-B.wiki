@@ -6,6 +6,12 @@
 
 The following wiki will present all commands, functions and possibilities of the bot. In addition, future functions are also presented.
 
+## Content
+
+- Command List
+- Functionality
+- Future ideas
+
 ## What about bugs?
 
 If you find any bugs, feel free to post them under GitHub Issues of this repository.
