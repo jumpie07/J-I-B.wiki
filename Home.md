@@ -9,8 +9,8 @@ The following wiki will present all commands, functions and possibilities of the
 ## Content
 
 - Command List
-- Functionality
-- Future ideas
+- ~~Functionality~~ (not implemented)
+- ~~Future ideas~~ (not implemented)
 
 ## What about bugs?
 
