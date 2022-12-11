@@ -47,4 +47,6 @@ Command | Parameters | Description
 Command | Parameters | Description
 ------- | ------ | -----------
 **/help** |  | Gives a multi-page list of commands with a short description of the effect and parameters (similar to this wiki page but less extensive). A link to this wiki is therefore also implemented in /help.
+
+# DOES NOT WORK ANYMORE!
 **/meme** |  | Sends Sends a random meme to the channel. NSWF memes are automatically filtered out. [https://meme-api.herokuapp.com/gimme](https://meme-api.herokuapp.com/gimme) is used as the source.
